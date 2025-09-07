@@ -15,20 +15,23 @@ defmodule Tunez.Music.Artist do
   end
 
   actions do
-    create :create do
-      accept [:name, :biography]
-    end
+    defaults [:create, :read, :update, :destroy]
+    default_accept [:name, :biography]
 
-    read :read do
-      primary? true
-    end
+    # create :create do
+    #   accept [:name, :biography]
+    # end
 
-    update :update do
-      accept [:name, :biography]
-    end
+    # read :read do
+    #   primary? true
+    # end
 
-    destroy :destroy do
-    end
+    # update :update do
+    #   accept [:name, :biography]
+    # end
+
+    # destroy :destroy do
+    # end
   end
 
   postgres do
