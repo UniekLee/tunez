@@ -18,6 +18,10 @@ defmodule Tunez.Music.Artist do
     create :create do
       accept [:name, :biography]
     end
+
+    read :read do
+      primary? true
+    end
   end
 
   postgres do
